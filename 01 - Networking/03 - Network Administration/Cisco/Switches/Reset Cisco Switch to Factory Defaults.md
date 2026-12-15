@@ -1,4 +1,4 @@
-# Reset Cisco Switch to Factory Defaults
+eset Cisco Switch to Factory Defaults
 
 ## 1. Connect to the switch
 
