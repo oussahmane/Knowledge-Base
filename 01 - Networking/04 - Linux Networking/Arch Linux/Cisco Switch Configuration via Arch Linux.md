@@ -1,4 +1,4 @@
-# Configure a Cisco Switch Using Arch Linux
+#onfigure a Cisco Switch Using Arch Linux
 
 ## 1. Connect to the Cisco Switch
 
