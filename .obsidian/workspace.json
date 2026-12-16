@@ -8,35 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "16cafdd9d612bc50",
+            "id": "23137a39fd11146c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Show Commands Reference.md",
+                "file": "01 - Networking/03 - Network Administration/Cisco/Switches/MySwitchNotes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Show Commands Reference"
-            }
-          },
-          {
-            "id": "62eca61931bce97e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01 - Networking/03 - Network Administration/Cisco/Switches/04 - Port Management/04 - Configure Port Security.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "04 - Configure Port Security"
+              "title": "MySwitchNotes"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -224,37 +209,37 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "62eca61931bce97e",
+  "active": "23137a39fd11146c",
   "lastOpenFiles": [
+    "README.md",
+    "pages.md",
+    "dev projects.md",
+    "Connect to Cisco Switch Using Arch Linux.md",
+    "Cisco Switch Initial Setup.md",
+    "Untitled.md",
+    "Untitled 1.md",
+    "Show Commands Reference.md",
+    "01 - Networking/04 - Linux Networking/Arch Linux/Cisco Switch Configuration via Arch Linux.md",
+    "01 - Networking/03 - Network Administration/Cisco/Switches/01 - Getting Started/03 - Reset Cisco Switch to Factory Defaults.md",
+    "01 - Networking/03 - Network Administration/Cisco/Switches/MySwitchNotes.md",
+    "01 - Networking/03 - Network Administration/Cisco/Switches/01 - Getting Started/01 - Connect to Cisco Switch Using Arch Linux.md",
+    "01 - Networking/03 - Network Administration/Cisco/Switches/04 - Port Management/04 - Configure Port Security.md",
+    "01 - Networking/03 - Network Administration/Cisco/Switches/Reset Cisco Switch to Factory Defaults.md",
     "01 - Networking/03 - Network Administration/Cisco/Switches/06 - Network Security/03 - Configure Port Security.md",
     "01 - Networking/03 - Network Administration/Cisco/Switches/07 - Monitoring and Troubleshooting/06 - Check MAC Address Table.md",
     "01 - Networking/03 - Network Administration/Cisco/Switches/09 - Lab Configurations/05 - Port Security Lab.md",
-    "Show Commands Reference.md",
     "01 - Networking/03 - Network Administration/Cisco/Switches/09 - Lab Configurations/04 - Spanning Tree Lab.md",
     "01 - Networking/03 - Network Administration/Cisco/Switches/09 - Lab Configurations/03 - Inter-VLAN Routing Lab.md",
     "01 - Networking/03 - Network Administration/Cisco/Switches/09 - Lab Configurations/02 - VLAN Segmentation Lab.md",
     "01 - Networking/03 - Network Administration/Cisco/Switches/08 - Maintenance and Recovery/05 - Reload and Reboot Switch.md",
     "01 - Networking/03 - Network Administration/Cisco/Switches/09 - Lab Configurations/01 - My Catalyst 2960+ Switch Configuration.md",
-    "01 - Networking/03 - Network Administration/Cisco/Switches/Reset Cisco Switch to Factory Defaults.md",
     "01 - Networking/03 - Network Administration/Cisco/Switches/09 - Lab Configurations",
     "01 - Networking/03 - Network Administration/Cisco/Switches/Untitled.md",
     "01 - Networking/03 - Network Administration/Cisco/Switches/08 - Maintenance and Recovery/04 - Factory Reset and Recovery.md",
     "01 - Networking/03 - Network Administration/Cisco/Switches/08 - Maintenance and Recovery/02 - IOS Image and Flash Management.md",
     "01 - Networking/03 - Network Administration/Cisco/Switches/08 - Maintenance and Recovery/03 - Upgrade Cisco IOS.md",
-    "01 - Networking/03 - Network Administration/Cisco/Switches/08 - Maintenance and Recovery/01 - Backup and Restore Configuration.md",
-    "01 - Networking/03 - Network Administration/Cisco/Switches/07 - Monitoring and Troubleshooting/07 - Ping and Connectivity Tests.md",
     "01 - Networking/03 - Network Administration/Cisco/Switches/08 - Maintenance and Recovery",
-    "01 - Networking/03 - Network Administration/Cisco/Switches/08.md",
-    "01 - Networking/03 - Network Administration/Cisco/Switches/07 - Monitoring and Troubleshooting/05 - Troubleshoot Interface Errors.md",
-    "01 - Networking/03 - Network Administration/Cisco/Switches/07 - Monitoring and Troubleshooting/01 - Show Commands Reference.md",
-    "01 - Networking/03 - Network Administration/Cisco/Switches/07 - Monitoring and Troubleshooting/04 - Troubleshoot Spanning Tree.md",
-    "01 - Networking/03 - Network Administration/Cisco/Switches/07 - Monitoring and Troubleshooting/03 - Troubleshoot Trunk Ports.md",
-    "01 - Networking/03 - Network Administration/Cisco/Switches/07 - Monitoring and Troubleshooting/02 - Troubleshoot VLAN Connectivity.md",
-    "01 - Networking/03 - Network Administration/Cisco/Switches/06 - Network Security/05 - Configure DHCP Snooping (if supported).md",
     "01 - Networking/03 - Network Administration/Cisco/Switches/07 - Monitoring and Troubleshooting",
-    "01 - Networking/03 - Network Administration/Cisco/Switches/06 - Network Security/04 - Disable Unused Ports.md",
-    "01 - Networking/03 - Network Administration/Cisco/Switches/06 - Network Security/02 - Configure SSH Access.md",
-    "01 - Networking/03 - Network Administration/Cisco/Switches/06 - Network Security/01 - Secure Console and VTY Access.md",
     "01 - Networking/03 - Network Administration/Cisco/Switches/06 - Network Security",
     "01 - Networking/03 - Network Administration/Cisco/Switches/05 - Switching and Redundancy/Untitled",
     "01 - Networking/03 - Network Administration/Cisco/Switches/05 - Switching and Redundancy",
