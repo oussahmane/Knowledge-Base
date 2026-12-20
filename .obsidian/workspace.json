@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Untitled 1.md",
+                "file": "01 - Networking/PacketTracerDocumentation/SiliconOasis/session2-configuration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Untitled 1"
+              "title": "session2-configuration"
             }
           },
           {
@@ -35,8 +35,7 @@
               "title": "Untitled 2"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -224,9 +223,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b4d73619da406893",
+  "active": "23137a39fd11146c",
   "lastOpenFiles": [
     "Untitled 1.md",
+    "01 - Networking/PacketTracerDocumentation/SiliconOasis/session2-configuration.md",
+    "01 - Networking/PacketTracerDocumentation/SiliconOasis",
+    "01 - Networking/CCNA/silicon oasis",
+    "01 - Networking/CCNA/Untitled.md",
     "Untitled 2.md",
     "README.md",
     "Show Commands Reference.md",
@@ -250,17 +253,13 @@
     "01 - Networking/PacketTracerDocumentation/Enterprise-Network-Lab/01 - Network Architecture/01 - Enterprise Network Architecture.md",
     "01 - Networking/PacketTracerDocumentation/Enterprise-Network-Lab/01 - Network Architecture",
     "01 - Networking/PacketTracerDocumentation/Enterprise-Network-Lab",
-    "01 - Networking/PacketTracerDocumentation/create-enterprise-lab.sh",
     "01 - Networking/PacketTracerDocumentation/Enterprise-Network-Lab/01 - Enterprise Network Architecture.md",
     "01 - Networking/PacketTracerDocumentation/Enterprise-Network-Lab/03 - Physical Network Topology.md",
     "01 - Networking/PacketTracerDocumentation/Enterprise-Network-Lab/02 - VLAN and IP Addressing Plan.md",
     "01 - Networking/PacketTracerDocumentation/Architecture.md",
-    "01 - Networking/PacketTracerDocumentation/Network",
     "01 - Networking/Untitled.md",
     "pages.md",
     "dev projects.md",
-    "Connect to Cisco Switch Using Arch Linux.md",
-    "Cisco Switch Initial Setup.md",
-    "01 - Networking/04 - Linux Networking/Arch Linux/Cisco Switch Configuration via Arch Linux.md"
+    "Connect to Cisco Switch Using Arch Linux.md"
   ]
 }
