@@ -40,3 +40,9 @@ creation switch using gns3
 
 
 medusa
+
+ollama
+
+llm studio
+
+ollma run model name
