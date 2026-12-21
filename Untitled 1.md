@@ -7,3 +7,7 @@ ssl
 https
 ftp
 ssh
+
+
+
+dhcp snooping

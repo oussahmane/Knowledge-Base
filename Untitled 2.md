@@ -1,1 +1,0 @@
-att all it comp in isrl (ransowar)

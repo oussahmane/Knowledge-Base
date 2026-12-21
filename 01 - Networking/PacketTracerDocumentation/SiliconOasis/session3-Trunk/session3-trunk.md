@@ -1,8 +1,7 @@
-- objective :
-    
-    - we want to make pc0 and pc3 in the same vlan on different switches
-        
-    - we want to make pc1 and pc2 in the same vlan on different switches
+
+theorique :
+-------------------------
+
         
 - observations :
     
@@ -43,6 +42,21 @@
     - "$ show interfaces trunk" command is used to display trunk information
         
     - if we do not need native VLAN functionality for any particular VLAN, it is better to configure an unused VLAN (such as VLAN 999) as the native VLAN on both switches and avoid using it for normal network traffic
+
+
+pratique :
+----------------------
+
+PacketTracer Project :
+------------------------------------------------
+
+- objective :
+    
+    - we want to make pc0 and pc3 in the same vlan on different switches
+        
+    - we want to make pc1 and pc2 in the same vlan on different switches
+
+
         
 - configuration :
     
@@ -143,3 +157,5 @@
         - switch 2 configuration :
             
             - $ switchport trunk native vlan 999
+
+
