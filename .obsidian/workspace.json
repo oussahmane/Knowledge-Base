@@ -4,39 +4,61 @@
     "type": "split",
     "children": [
       {
-        "id": "2c52f446e4dff4e3",
+        "id": "fbb1cfd35c444cbc",
         "type": "tabs",
         "children": [
           {
-            "id": "226801503409972d",
+            "id": "ec399f08f41519b5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 - Networking/PacketTracerDocumentation/SiliconOasis/session4-InterVlanRouting/GNS3Lab/1-InterVlanRouting.md",
+                "file": "network attacks.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "1-InterVlanRouting"
+              "title": "network attacks"
             }
           },
           {
-            "id": "3a5de2ca7bb9f95e",
+            "id": "1de9f94e160a66ef",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 - Networking/PacketTracerDocumentation/SiliconOasis/session4-InterVlanRouting/PacketTracerLab/2-pr-InterVlanRouting&Trunk.md",
+                "file": "change ip address in lunix.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2-pr-InterVlanRouting&Trunk"
+              "title": "change ip address in lunix"
+            }
+          },
+          {
+            "id": "fac935e5e2876b46",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01 - Networking/05 - DzItNotes/fortigate_cisco_lab_documentation.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "fortigate_cisco_lab_documentation"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -98,7 +120,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 486.2816162109375
+    "width": 356.07470703125
   },
   "right": {
     "id": "48c83b65d4cb4946",
@@ -204,13 +226,23 @@
               "icon": "lucide-file",
               "title": "New tab"
             }
+          },
+          {
+            "id": "d5949ad4141b9ead",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw-sidepanel",
+              "state": {},
+              "icon": "excalidraw-icon",
+              "title": "Excalidraw Sidepanel"
+            }
           }
-        ]
+        ],
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
-    "width": 257.3505859375,
-    "collapsed": true
+    "width": 257.3505859375
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -221,46 +253,47 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "3a5de2ca7bb9f95e",
+  "active": "ec399f08f41519b5",
   "lastOpenFiles": [
-    "01 - Networking/PacketTracerDocumentation/SiliconOasis/session4-InterVlanRouting/PacketTracerLab/1-pr-InterVlanRouting.md",
-    "01 - Networking/PacketTracerDocumentation/SiliconOasis/session4-InterVlanRouting/PacketTracerLab/2-pr-InterVlanRouting&Trunk.md",
-    "01 - Networking/PacketTracerDocumentation/SiliconOasis/session4-InterVlanRouting/GNS3Lab/2-pr-InterVlanRouting&Trunk.md",
-    "01 - Networking/PacketTracerDocumentation/SiliconOasis/session4-InterVlanRouting/GNS3Lab/1-InterVlanRouting.md",
-    "01 - Networking/PacketTracerDocumentation/SiliconOasis/session4-InterVlanRouting/1-session4-th.md",
-    "01 - Networking/PacketTracerDocumentation/SiliconOasis/session2-configuration.md",
-    "01 - Networking/PacketTracerDocumentation/SiliconOasis/session4-InterVlanRouting/GNS3Lab",
-    "01 - Networking/PacketTracerDocumentation/SiliconOasis/session4-InterVlanRouting/PacketTracerLab",
-    "01 - Networking/PacketTracerDocumentation/SiliconOasis/session3-Trunk",
-    "01 - Networking/PacketTracerDocumentation/SiliconOasis/session4-InterVlanRouting",
-    "Untitled 1.md",
-    "01 - Networking/PacketTracerDocumentation/SiliconOasis/session3-Trunk/session3-trunk.md",
-    "pages.md",
+    "01 - Networking/05 - DzItNotes/fortigate_cisco_lab_documentation.md",
+    "01 - Networking/05 - DzItNotes/1-firewall fortinet.md",
+    "01 - Networking/05 - DzItNotes/1-firewall fortinet diagram.md",
+    "01 - Networking/05 - DzItNotes/2-firewall fortinet diagram.md",
+    "FORTINET FORTIGATE 51E.md",
+    "network attacks.md",
+    "01 - Networking/05 - DzItNotes/switch sisco configuration.md",
+    "01 - Networking/05 - DzItNotes/FortiGate and Cisco VLAN Lab Topology.png",
+    "change ip address in lunix.md",
+    "fortigate connection estabilisation.md",
     "README.md",
-    "Show Commands Reference.md",
-    "session3-trunk.md",
-    "session3-trunks.md",
-    "Untitled.md",
-    "Untitled 2.md",
-    "01 - Networking/PacketTracerDocumentation/SiliconOasis",
-    "01 - Networking/CCNA/silicon oasis",
-    "01 - Networking/CCNA/Untitled.md",
-    "01 - Networking/03 - Network Administration/Cisco/Switches/MySwitchNotes.md",
-    "01 - Networking/PacketTracerDocumentation/Enterprise-Network-Lab/07 - Troubleshooting",
-    "01 - Networking/PacketTracerDocumentation/Enterprise-Network-Lab/06 - Network Security",
-    "01 - Networking/PacketTracerDocumentation/Enterprise-Network-Lab/05 - Wireless",
-    "01 - Networking/PacketTracerDocumentation/Enterprise-Network-Lab/04 - Network Services/02 - DNS Configuration.md",
-    "01 - Networking/PacketTracerDocumentation/Enterprise-Network-Lab/04 - Network Services/01 - DHCP Configuration.md",
-    "01 - Networking/PacketTracerDocumentation/Enterprise-Network-Lab/04 - Network Services",
-    "01 - Networking/PacketTracerDocumentation/Enterprise-Network-Lab/03 - Routing/01 - Router-on-a-Stick.md",
-    "01 - Networking/PacketTracerDocumentation/Enterprise-Network-Lab/02 - Switching/04 - Trunking and STP.md",
-    "01 - Networking/PacketTracerDocumentation/Enterprise-Network-Lab/02 - Switching/03 - VLAN Configuration.md",
-    "01 - Networking/PacketTracerDocumentation/Enterprise-Network-Lab/02 - Switching/02 - SW2 Configuration.md",
-    "01 - Networking/PacketTracerDocumentation/Enterprise-Network-Lab/02 - Switching/01 - SW1 Configuration.md",
-    "01 - Networking/PacketTracerDocumentation/Enterprise-Network-Lab/01 - Network Architecture/03 - Physical Network Topology.md",
-    "01 - Networking/PacketTracerDocumentation/Enterprise-Network-Lab/01 - Network Architecture/02 - VLAN and IP Addressing Plan.md"
+    "Excalidraw/Drawing 2026-12-22 11.14.55.excalidraw.md",
+    "Excalidraw/Libraries/local-library.excalidrawlib",
+    "Excalidraw/Libraries",
+    "Excalidraw/resource-collections.json",
+    "Excalidraw",
+    "01 - Networking/fortinet nse 4 certification/4-fortigateSecuritFabricFundamentals/2-SecurityFabricOverView.md",
+    "01 - Networking/fortinet nse 4 certification/4-fortigateSecuritFabricFundamentals/1-IntroToSecurityFabric.md",
+    "01 - Networking/fortinet nse 4 certification/4-fortigateSecuritFabricFundamentals",
+    "01 - Networking/fortinet nse 4 certification",
+    "01 - Networking/CCNA/silicon oasis/CCNA2/session5-Stp/01 - Theorique/1-session5-th.md",
+    "01 - Networking/05 - DzItNotes",
+    "01 - Networking/CCNA/silicon oasis/CCNA2/session5-Stp/03 - GNS3Lab",
+    "01 - Networking/CCNA/silicon oasis/CCNA2/session5-Stp/02 - PacketTracerLab",
+    "01 - Networking/CCNA/silicon oasis/CCNA2/session5-Stp/01 - Theorique",
+    "999 - Others/Untitled 1.md",
+    "01 - Networking/CCNA/silicon oasis/CCNA2/session4-InterVlanRouting/03 - GNS3Lab/1-InterVlanRouting.md",
+    "01 - Networking/CCNA/silicon oasis/CCNA2/session4-InterVlanRouting/02 - PacketTracerLab/2-pr-InterVlanRouting&Trunk.md",
+    "01 - Networking/CCNA/silicon oasis/CCNA2/session4-InterVlanRouting/02 - PacketTracerLab/1-pr-InterVlanRouting.md",
+    "01 - Networking/CCNA/silicon oasis/CCNA2/session4-InterVlanRouting/03 - GNS3Lab/2-pr-InterVlanRouting&Trunk.md",
+    "01 - Networking/CCNA/silicon oasis/CCNA2/session4-InterVlanRouting/01 - Theorique/1-session4-th.md",
+    "01 - Networking/CCNA/silicon oasis/CCNA2/session2-configuration/session2-configuration.md",
+    "01 - Networking/CCNA/silicon oasis/CCNA2/session3-Trunk/session3-trunk.md",
+    "999 - Others/pages.md",
+    "999 - Others/Show Commands Reference.md",
+    "session3-trunk.md"
   ]
 }
